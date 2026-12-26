@@ -1,0 +1,7 @@
+dataset,with_G1_G2,anova_f,anova_p,group1,group2,meandiff,p_adj,lower,upper,reject
+unified_1044,True,0.4455,0.6507,Logistic Regression,Random Forest,0.0076,0.7448,-0.0199,0.0352,False
+unified_1044,True,0.4455,0.6507,Logistic Regression,XGBoost,0.0091,0.6642,-0.0185,0.0366,False
+unified_1044,True,0.4455,0.6507,Random Forest,XGBoost,0.0014,0.9898,-0.0261,0.0289,False
+unified_1044,False,5.1463,0.0243,Logistic Regression,Random Forest,0.0308,0.038,0.0017,0.06,True
+unified_1044,False,5.1463,0.0243,Logistic Regression,XGBoost,0.0298,0.0447,0.0007,0.059,True
+unified_1044,False,5.1463,0.0243,Random Forest,XGBoost,-0.001,0.9954,-0.0301,0.0282,False

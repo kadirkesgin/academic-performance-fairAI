@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or reproduced results, please cite the published article below."
+title: "Beyond Performance: Explaining and Ensuring Fairness in Student Academic Performance Prediction with Machine Learning"
+type: software
+authors:
+  - family-names: Kesgin
+    given-names: Kadir
+    affiliation: "Bandırma Onyedi Eylül University, Türkiye"
+    email: kadir@bandirma.edu.tr
+  - family-names: Kiraz
+    given-names: Salih
+    affiliation: "Bandırma Onyedi Eylül University, Türkiye"
+  - family-names: Kosunalp
+    given-names: Selahattin
+    affiliation: "Bandırma Onyedi Eylül University, Türkiye"
+  - family-names: Stoycheva
+    given-names: Bozhana
+    affiliation: "University of Ruse, Bulgaria"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kesgin
+      given-names: Kadir
+    - family-names: Kiraz
+      given-names: Salih
+    - family-names: Kosunalp
+      given-names: Selahattin
+    - family-names: Stoycheva
+      given-names: Bozhana
+  title: "Beyond Performance: Explaining and Ensuring Fairness in Student Academic Performance Prediction with Machine Learning"
+  journal: "Applied Sciences"
+  volume: 15
+  issue: 15
+  start: 8409
+  year: 2025
+  doi: "10.3390/app15158409"
+  url: "https://www.mdpi.com/2076-3417/15/15/8409"

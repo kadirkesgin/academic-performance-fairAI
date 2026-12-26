@@ -1,0 +1,7 @@
+dataset,n_total,n_train,n_test,with_G1_G2,model,cv_r2_mean,cv_r2_std,test_mse,test_rmse,test_mae,test_r2
+unified_1044,1044,835,209,True,Linear Regression,0.8227,0.0356,3.2186,1.7941,1.0598,0.7918
+unified_1044,1044,835,209,True,Random Forest Regressor,0.8438,0.0766,2.8799,1.697,0.9612,0.8137
+unified_1044,1044,835,209,True,XGBoost Regressor,0.8304,0.0821,2.7324,1.653,0.951,0.8233
+unified_1044,1044,835,209,False,Linear Regression,0.1581,0.0791,14.0213,3.7445,2.6519,0.0931
+unified_1044,1044,835,209,False,Random Forest Regressor,0.295,0.1067,13.9767,3.7385,2.6664,0.096
+unified_1044,1044,835,209,False,XGBoost Regressor,0.2704,0.113,13.9108,3.7297,2.706,0.1003

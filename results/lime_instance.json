@@ -1,0 +1,48 @@
+{
+  "test_row_position": 62,
+  "true_label": 0,
+  "predicted_label": 0,
+  "predicted_prob_pass": 0.4361,
+  "contributions": [
+    {
+      "feature_rule": "-0.45 < G2 <= -0.18",
+      "weight_toward_pass": -0.0672
+    },
+    {
+      "feature_rule": "0.00 < paid_yes <= 1.00",
+      "weight_toward_pass": -0.0652
+    },
+    {
+      "feature_rule": "Fjob_teacher <= 0.00",
+      "weight_toward_pass": 0.0568
+    },
+    {
+      "feature_rule": "sex_M <= 0.00",
+      "weight_toward_pass": 0.0553
+    },
+    {
+      "feature_rule": "Mjob_teacher <= 0.00",
+      "weight_toward_pass": 0.0483
+    },
+    {
+      "feature_rule": "schoolsup_yes <= 0.00",
+      "weight_toward_pass": 0.0476
+    },
+    {
+      "feature_rule": "0.00 < Fedu_2 <= 1.00",
+      "weight_toward_pass": 0.0464
+    },
+    {
+      "feature_rule": "guardian_mother <= 0.00",
+      "weight_toward_pass": -0.0461
+    },
+    {
+      "feature_rule": "Mjob_health <= 0.00",
+      "weight_toward_pass": 0.0423
+    },
+    {
+      "feature_rule": "goout <= -1.05",
+      "weight_toward_pass": 0.0401
+    }
+  ]
+}

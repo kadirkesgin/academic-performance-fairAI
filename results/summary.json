@@ -1,0 +1,98 @@
+{
+  "datasets": {
+    "student_mat_rows": 395,
+    "student_por_rows": 649,
+    "unified_rows": 1044,
+    "unified_pass_rate": 0.7797,
+    "math_pass_rate": 0.6709,
+    "unified_smote_train_counts": {
+      "train_before_pass": 651,
+      "train_before_fail": 184,
+      "train_after_pass": 651,
+      "train_after_fail": 651
+    }
+  },
+  "best_hyperparameters_unified": {
+    "XGBoost_with_G1_G2": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 100
+    },
+    "XGBoost_without_G1_G2": {
+      "learning_rate": 0.01,
+      "max_depth": 5,
+      "n_estimators": 200
+    },
+    "RandomForest_with_G1_G2": {
+      "max_depth": 10,
+      "min_samples_split": 5,
+      "n_estimators": 200
+    }
+  },
+  "threshold_optimization_xgb": {
+    "oof_optimal_threshold": 0.2638,
+    "test_accuracy_default_0.50": 0.89,
+    "test_f1_pass_default_0.50": 0.9274,
+    "test_accuracy_optimal": 0.9378,
+    "test_f1_pass_optimal": 0.9605
+  },
+  "intersectional_sex_medu_stats": {
+    "actual_dp_gap_all": 0.3182,
+    "actual_dp_gap_n_ge_5": 0.1818,
+    "pred_dp_gap_all": 0.4545,
+    "pred_dp_gap_n_ge_5": 0.2759
+  },
+  "lr_error_analysis_counts": {
+    "total_errors": 17,
+    "false_negatives": 10,
+    "false_positives": 7
+  },
+  "lime_instance_summary": {
+    "test_row_position": 62,
+    "true_label": 0,
+    "predicted_label": 0,
+    "predicted_prob_pass": 0.4361,
+    "contributions": [
+      {
+        "feature_rule": "-0.45 < G2 <= -0.18",
+        "weight_toward_pass": -0.0672
+      },
+      {
+        "feature_rule": "0.00 < paid_yes <= 1.00",
+        "weight_toward_pass": -0.0652
+      },
+      {
+        "feature_rule": "Fjob_teacher <= 0.00",
+        "weight_toward_pass": 0.0568
+      },
+      {
+        "feature_rule": "sex_M <= 0.00",
+        "weight_toward_pass": 0.0553
+      },
+      {
+        "feature_rule": "Mjob_teacher <= 0.00",
+        "weight_toward_pass": 0.0483
+      },
+      {
+        "feature_rule": "schoolsup_yes <= 0.00",
+        "weight_toward_pass": 0.0476
+      },
+      {
+        "feature_rule": "0.00 < Fedu_2 <= 1.00",
+        "weight_toward_pass": 0.0464
+      },
+      {
+        "feature_rule": "guardian_mother <= 0.00",
+        "weight_toward_pass": -0.0461
+      },
+      {
+        "feature_rule": "Mjob_health <= 0.00",
+        "weight_toward_pass": 0.0423
+      },
+      {
+        "feature_rule": "goout <= -1.05",
+        "weight_toward_pass": 0.0401
+      }
+    ]
+  }
+}
